@@ -18,7 +18,7 @@ Application de bureau en Python orienté objet (MVC) : produits, entrées et sor
 
 ## 👥 Projets d'équipe
 
-Projets réalisés en équipe, auxquels j'ai participé. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
+Projets réalisés en équipe, dans lesquels j'étais **chef de projet** : j'organisais le travail, je répartissais les tâches entre les membres et je suivais l'avancement jusqu'à la livraison. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
 
 - 🛒 **MarketLocal** : place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques. [Site web](https://github.com/HassanMohamedAmine/marketlocal-web) en `Next.js` `React` `TypeScript` `Tailwind`, et [API](https://github.com/HassanMohamedAmine/marketlocal-api) en `Laravel 12` `PHP` `Docker`.
 - 🏫 **[GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS)** : plateforme de gestion scolaire (inscriptions, filières, classes, notes, absences, finances, bulletins, notifications). `Laravel` `Blade`
@@ -34,6 +34,7 @@ Projets réalisés en équipe, auxquels j'ai participé. Les dépôts d'origine 
 | Bases de données | PostgreSQL, Sequelize, MongoDB, MySQL, SQLite |
 | Outils | Git et GitHub, GitHub Actions, Docker, Netlify, Render |
 | Documents | Génération de PDF (bulletins, reçus, factures), QR codes vérifiables |
+| Gestion de projet | Chef de projet en équipe : planification, répartition des tâches, suivi, travail avec Git et GitHub |
 | Autres | Python (POO), SMS (Orange, Twilio), Mobile Money |
 
 ## 📫 Me contacter

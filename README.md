@@ -18,12 +18,17 @@ Application de bureau en Python orienté objet (MVC) : produits, entrées et sor
 
 ## 👥 Projets d'équipe
 
-Projets réalisés en équipe, dans lesquels j'étais **chef de projet** : j'organisais le travail, je répartissais les tâches entre les membres et je suivais l'avancement jusqu'à la livraison. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
+Projets réalisés en équipe, avec mon rôle dans chacun. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
 
-- 🛒 **MarketLocal** : place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques. [Site web](https://github.com/HassanMohamedAmine/marketlocal-web) en `Next.js` `React` `TypeScript` `Tailwind`, et [API](https://github.com/HassanMohamedAmine/marketlocal-api) en `Laravel 12` `PHP` `Docker`.
-- 🏫 **[GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS)** : plateforme de gestion scolaire (inscriptions, filières, classes, notes, absences, finances, bulletins, notifications). `Laravel` `Blade`
-- 📂 **[Numérique Document](https://github.com/HassanMohamedAmine/numerique_document)** : gestion documentaire d'un établissement, avec numérisation des documents. `React` `Express` `MongoDB`
-- Autres : [gestion_etablissement-](https://github.com/HassanMohamedAmine/gestion_etablissement-), [Archives-MC-Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador), [monprojet](https://github.com/HassanMohamedAmine/monprojet)
+| Projet | Mon rôle | Description | Technologies |
+|---|---|---|---|
+| 📂 [Numérique Document](https://github.com/HassanMohamedAmine/numerique_document) | **Chef de projet** | Gestion documentaire d'un établissement, avec numérisation des documents | `React` `Express` `MongoDB` |
+| 🗄️ [Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador) | **Scrum Master** | Gestion des archives de la Cité des Métiers et des Compétences de Nador | `PHP` |
+| 🛒 [MarketLocal (site web)](https://github.com/HassanMohamedAmine/marketlocal-web) | **Développeur full-stack** | Place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques | `Next.js` `React` `TypeScript` `Tailwind` |
+| 🛒 [MarketLocal (API)](https://github.com/HassanMohamedAmine/marketlocal-api) | **Développeur full-stack** | API de la place de marché | `Laravel 12` `PHP` `MySQL` `Docker` |
+| 🏫 [GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS) | **Développeur full-stack** | Gestion scolaire : inscriptions, filières, classes, notes, absences, finances, bulletins | `Laravel` `Blade` `MySQL` |
+| 🏫 [Gestion établissement](https://github.com/HassanMohamedAmine/gestion_etablissement-) | **Développeur full-stack** | Gestion d'établissement | `Laravel` `Blade` |
+| 🧩 [monprojet](https://github.com/HassanMohamedAmine/monprojet) | **Développeur full-stack** | Projet d'équipe | `PHP` |
 
 ## 🛠️ Compétences
 
@@ -34,7 +39,7 @@ Projets réalisés en équipe, dans lesquels j'étais **chef de projet** : j'org
 | Bases de données | PostgreSQL, Sequelize, MongoDB, MySQL, SQLite |
 | Outils | Git et GitHub, GitHub Actions, Docker, Netlify, Render |
 | Documents | Génération de PDF (bulletins, reçus, factures), QR codes vérifiables |
-| Gestion de projet | Chef de projet en équipe : planification, répartition des tâches, suivi, travail avec Git et GitHub |
+| Gestion de projet | Chef de projet (planification, répartition des tâches, suivi), Scrum Master (méthode agile Scrum), travail en équipe avec Git et GitHub |
 | Autres | Python (POO), SMS (Orange, Twilio), Mobile Money |
 
 ## 📫 Me contacter

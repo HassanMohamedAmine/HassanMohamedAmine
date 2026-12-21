@@ -16,13 +16,22 @@ Application de facturation pour une boutique de meubles. Elle reproduit le carne
 Application de bureau en Python orienté objet (MVC) : produits, entrées et sorties de stock, gains et pertes, export CSV.
 `Python` `Tkinter` `SQLite`
 
+## 👥 Projets d'équipe
+
+Projets réalisés en équipe, auxquels j'ai participé. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
+
+- 🛒 **MarketLocal** : place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques. [Site web](https://github.com/HassanMohamedAmine/marketlocal-web) en `Next.js` `React` `TypeScript` `Tailwind`, et [API](https://github.com/HassanMohamedAmine/marketlocal-api) en `Laravel 12` `PHP` `Docker`.
+- 🏫 **[GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS)** : plateforme de gestion scolaire (inscriptions, filières, classes, notes, absences, finances, bulletins, notifications). `Laravel` `Blade`
+- 📂 **[Numérique Document](https://github.com/HassanMohamedAmine/numerique_document)** : gestion documentaire d'un établissement, avec numérisation des documents. `React` `Express` `MongoDB`
+- Autres : [gestion_etablissement-](https://github.com/HassanMohamedAmine/gestion_etablissement-), [Archives-MC-Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador), [monprojet](https://github.com/HassanMohamedAmine/monprojet)
+
 ## 🛠️ Compétences
 
 | Domaine | Technologies |
 |---|---|
-| Front-end | React, Vite, Tailwind CSS, HTML/CSS/JavaScript, PWA (installable, hors-ligne) |
-| Back-end | Node.js, Express, API REST, Socket.io, authentification JWT |
-| Bases de données | PostgreSQL, Sequelize, SQLite |
+| Front-end | React, Next.js, TypeScript, Vite, Tailwind CSS, HTML/CSS/JavaScript, PWA (installable, hors-ligne) |
+| Back-end | Node.js, Express, Laravel (PHP), API REST, Socket.io, authentification JWT |
+| Bases de données | PostgreSQL, Sequelize, MongoDB, MySQL, SQLite |
 | Outils | Git et GitHub, GitHub Actions, Docker, Netlify, Render |
 | Documents | Génération de PDF (bulletins, reçus, factures), QR codes vérifiables |
 | Autres | Python (POO), SMS (Orange, Twilio), Mobile Money |

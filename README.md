@@ -24,8 +24,8 @@ Projets réalisés en équipe, avec mon rôle dans chacun. Les dépôts d'origin
 |---|---|---|---|
 | 📂 [Numérique Document](https://github.com/HassanMohamedAmine/numerique_document) | **Chef de projet** | Gestion documentaire d'un établissement, avec numérisation des documents | `React` `Express` `MongoDB` |
 | 🗄️ [Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador) | **Scrum Master** | Gestion des archives de la Cité des Métiers et des Compétences de Nador | `PHP` |
-| 🛒 [MarketLocal (site web)](https://github.com/HassanMohamedAmine/marketlocal-web) | **Développeur full-stack** | Place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques | `Next.js` `React` `TypeScript` `Tailwind` |
-| 🛒 [MarketLocal (API)](https://github.com/HassanMohamedAmine/marketlocal-api) | **Développeur full-stack** | API de la place de marché | `Laravel 12` `PHP` `MySQL` `Docker` |
+| 🛒 [MarketLocal (site web)](https://github.com/HassanMohamedAmine/marketlocal-web) | **Scrum Master** | Place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques | `Next.js` `React` `TypeScript` `Tailwind` |
+| 🛒 [MarketLocal (API)](https://github.com/HassanMohamedAmine/marketlocal-api) | **Chef de projet & développeur full-stack** | API de la place de marché | `Laravel 12` `PHP` `MySQL` `Docker` |
 | 🏫 [GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS) | **Développeur full-stack** | Gestion scolaire : inscriptions, filières, classes, notes, absences, finances, bulletins | `Laravel` `Blade` `MySQL` |
 | 🏫 [Gestion établissement](https://github.com/HassanMohamedAmine/gestion_etablissement-) | **Développeur full-stack** | Gestion d'établissement | `Laravel` `Blade` |
 | 🧩 [monprojet](https://github.com/HassanMohamedAmine/monprojet) | **Développeur full-stack** | Projet d'équipe | `PHP` |

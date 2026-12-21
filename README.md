@@ -30,4 +30,5 @@ Application de bureau en Python orienté objet (MVC) : produits, entrées et sor
 ## 📫 Me contacter
 
 - ✉️ E-mail : **alhassanekaba182@gmail.com**
-- 💼 Ouvert aux missions freelance et aux opportunités en développement web.
+- 💼 LinkedIn : [Alhassane Kaba](https://www.linkedin.com/in/alhassane-kaba-4b4131324)
+- 🤝 Ouvert aux missions freelance et aux opportunités en développement web.

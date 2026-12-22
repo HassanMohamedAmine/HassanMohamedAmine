@@ -46,4 +46,5 @@ Projets réalisés en équipe, avec mon rôle dans chacun. Les dépôts d'origin
 
 - ✉️ E-mail : **alhassanekaba182@gmail.com**
 - 💼 LinkedIn : [Alhassane Kaba](https://www.linkedin.com/in/alhassane-kaba-4b4131324)
+- 🌐 Portfolio : [hassanmohamedamine.github.io](https://hassanmohamedamine.github.io) — CV téléchargeable
 - 🤝 Ouvert aux missions freelance et aux opportunités en développement web.

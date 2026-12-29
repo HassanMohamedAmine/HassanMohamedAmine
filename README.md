@@ -18,10 +18,10 @@ Application de bureau en Python orienté objet (MVC) : produits, entrées et sor
 
 ## 💼 Stages
 
-| Période | Structure | Missions |
+| Période | Structure | Rôle et missions |
 |---|---|---|
-| Juin – août 2025 (3 mois) | **Life Makers Association**, Nador (Maroc) | Stagiaire développeur : analyse des besoins, développement et optimisation d'applications et d'outils numériques pour l'association, contenus digitaux, travail en équipe |
-| Mai 2025 | **Service IT de la Cité des Métiers et des Compétences de Nador** | Stagiaire développeur : application de gestion des archives de l'établissement ([Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador)), avec analyse des besoins, conception des modules, centralisation et sécurisation des documents |
+| Juin – août 2025 (3 mois) | **Life Makers Association**, Nador (Maroc) | **Chef de projet & Scrum Master** : pilotage des projets digitaux en Scrum (répartition des tâches, sprints, suivi de l'équipe), analyse des besoins, développement et optimisation d'applications et d'outils numériques pour l'association, contenus digitaux, travail en équipe |
+| Mai 2025 | **Service IT de la Cité des Métiers et des Compétences de Nador** | **Chef de projet & Scrum Master** : pilotage de l'équipe en Scrum pour l'application de gestion des archives de l'établissement ([Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador)), avec analyse des besoins, conception des modules, centralisation et sécurisation des documents |
 
 ## 👥 Projets d'équipe
 
@@ -30,7 +30,7 @@ Projets réalisés en équipe, avec mon rôle dans chacun. Les dépôts d'origin
 | Projet | Mon rôle | Description | Technologies |
 |---|---|---|---|
 | 📂 [Numérique Document](https://github.com/HassanMohamedAmine/numerique_document) | **Chef de projet** | Gestion documentaire d'un établissement, avec numérisation des documents | `React` `Express` `MongoDB` |
-| 🗄️ [Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador) | **Scrum Master** | Gestion des archives de la Cité des Métiers et des Compétences de Nador | `PHP` |
+| 🗄️ [Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador) | **Chef de projet & Scrum Master** | Gestion des archives de la Cité des Métiers et des Compétences de Nador | `PHP` |
 | 🛒 [MarketLocal (site web)](https://github.com/HassanMohamedAmine/marketlocal-web) | **Scrum Master** | Place de marché qui rapproche les acheteurs des artisans, producteurs et petites boutiques | `Next.js` `React` `TypeScript` `Tailwind` |
 | 🛒 [MarketLocal (API)](https://github.com/HassanMohamedAmine/marketlocal-api) | **Chef de projet & développeur full-stack** | API de la place de marché | `Laravel 12` `PHP` `MySQL` `Docker` |
 | 🏫 [GS Établissement](https://github.com/HassanMohamedAmine/GS_ETABLISSEMENT_GS) | **Développeur full-stack** | Gestion scolaire : inscriptions, filières, classes, notes, absences, finances, bulletins | `Laravel` `Blade` `MySQL` |

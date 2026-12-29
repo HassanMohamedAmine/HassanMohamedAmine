@@ -16,6 +16,13 @@ Application de facturation pour une boutique de meubles. Elle reproduit le carne
 Application de bureau en Python orienté objet (MVC) : produits, entrées et sorties de stock, gains et pertes, export CSV.
 `Python` `Tkinter` `SQLite`
 
+## 💼 Stages
+
+| Période | Structure | Missions |
+|---|---|---|
+| Juin – août 2025 (3 mois) | **Life Makers Association**, Nador (Maroc) | Stagiaire développeur : analyse des besoins, développement et optimisation d'applications et d'outils numériques pour l'association, contenus digitaux, travail en équipe |
+| Mai 2025 | **Service IT de la Cité des Métiers et des Compétences de Nador** | Stagiaire développeur : application de gestion des archives de l'établissement ([Archives CMC Nador](https://github.com/HassanMohamedAmine/Archives-MC-Nador)), avec analyse des besoins, conception des modules, centralisation et sécurisation des documents |
+
 ## 👥 Projets d'équipe
 
 Projets réalisés en équipe, avec mon rôle dans chacun. Les dépôts d'origine sont sur [alhassane224624](https://github.com/alhassane224624).
